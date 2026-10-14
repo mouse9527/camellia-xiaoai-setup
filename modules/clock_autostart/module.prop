@@ -1,0 +1,6 @@
+id=clock_autostart
+name=Living Room Clock Autostart
+version=v3
+versionCode=3
+author=local
+description=Launch com.mouse.clock after boot and bring it back after 3 min idle (skips while XiaoAi is speaking or listening)

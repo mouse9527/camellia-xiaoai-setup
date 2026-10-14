@@ -1,0 +1,6 @@
+id=adb_wifi_keepalive
+name=ADB over WiFi (always on)
+version=v1
+versionCode=1
+author=local
+description=Keep USB debugging enabled and adbd listening on TCP 5555 (legacy mode, no pairing code; RSA key authorization still required)

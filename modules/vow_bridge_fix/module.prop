@@ -1,0 +1,6 @@
+id=vow_bridge_fix
+name=VOW Bridge Fix (XiaoAi wakeup)
+version=v1
+versionCode=1
+author=local
+description=Force-start MTK VoiceWakeupBridgeService (vow_bridge) on camellia OS2 port so XiaoAi voice wakeup works

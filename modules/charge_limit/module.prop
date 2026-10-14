@@ -1,0 +1,6 @@
+id=charge_limit
+name=Charge Limit 60-80
+version=v1
+versionCode=1
+author=local
+description=Keep battery between 60% and 80% while plugged in (via input_suspend) for always-on XiaoAi/clock use

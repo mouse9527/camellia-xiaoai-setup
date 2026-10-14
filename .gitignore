@@ -1,0 +1,7 @@
+dist/
+out/
+backup/
+*.img
+*.jar
+*.apk
+.DS_Store
