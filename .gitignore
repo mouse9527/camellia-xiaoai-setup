@@ -3,5 +3,6 @@ out/
 backup/
 *.img
 *.jar
+*.so
 *.apk
 .DS_Store

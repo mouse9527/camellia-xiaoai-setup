@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Zip the script-only Magisk modules into dist/.
-# vow_bridge_fix is built separately (scripts/build_vow_bridge_fix.sh) because it
-# needs the device's own jar.
+# vow_bridge_fix and gpuwork_noabort are built separately (scripts/build_vow_bridge_fix.sh,
+# scripts/build_gpuwork_noabort.sh) because they patch the device's own jar / .so.
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)

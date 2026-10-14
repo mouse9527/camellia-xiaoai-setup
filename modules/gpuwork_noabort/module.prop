@@ -1,0 +1,6 @@
+id=gpuwork_noabort
+name=GpuWork no-abort (4.14 kernel)
+version=v1
+versionCode=1
+author=local
+description=Stop gpuservice crash-looping every 5s: skip abortOnMismatch in libgpuwork when the gpuWork BPF maps are missing on the 4.14 kernel
